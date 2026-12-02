@@ -1,5 +1,7 @@
 # cfd-profile-audit
 
+> **Maintenance status (2026-12-02):** development is consolidated into [RDE/tools/cfd-profile-audit](https://github.com/hengyuhang61-creator/research-decision-engine/tree/main/tools/cfd-profile-audit). The standalone package is still installable from that checkout using `python -m pip install ./tools/cfd-profile-audit`. This repository, releases, and historical citations are retained.
+
 **Know what your CFD error score actually covers.**
 
 *Coverage-aware validation of CFD velocity profiles, with reproducible NASA shock–boundary-layer interaction examples.*
